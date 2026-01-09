@@ -1,0 +1,26 @@
+{
+    "scanId": "docker-test-extraction-001",
+    "organizationId": "test-tenant",
+    "config": {
+        "auth": {
+            "hubspot": {
+                "accessToken": "your_new_token_here",
+                "properties": [
+                    "dealname",
+                    "amount",
+                    "dealstage",
+                    "pipeline",
+                    "closedate",
+                    "createdate",
+                    "hs_lastmodifieddate"
+                ]
+            }
+        },
+        "filters": {
+            "batchSize": 50,
+            "checkpointInterval": 5,
+            "archived": false,
+            "maxDeals": 10
+        }
+    }
+}
